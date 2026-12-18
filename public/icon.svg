@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1f6feb"/>
+  <g fill="none" stroke="#fff" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="136" y="120" width="240" height="160" rx="16"/>
+    <path d="M256 280v56M176 392h160M256 336v56"/>
+  </g>
+  <text x="256" y="226" font-family="Segoe UI, Arial, sans-serif" font-size="84" font-weight="700" fill="#fff" text-anchor="middle">FI</text>
+</svg>
